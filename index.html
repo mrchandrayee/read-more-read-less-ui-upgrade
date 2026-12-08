@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6fa">
+  <title>Read More / Read Less UI Upgrade</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>READ MORE / READ LESS UI UPGRADE</h1>
+      <p class="stack">HTML | CSS | JS</p>
+    </header>
+
+    <section class="demo basic-demo" aria-labelledby="basic-title">
+      <h2 id="basic-title">BASIC READ MORE / READ LESS</h2>
+      <article class="basic-card">
+        <h3>Web Design Trends</h3>
+        <p class="basic-copy">
+          Web design is constantly evolving, and new trends bring fresh opportunities for better user experiences.
+          <span class="extra basic-extra" hidden> From minimal layouts to interactive elements, designers are focusing more on accessibility, performance, and meaningful interactions.</span>
+        </p>
+        <button class="text-button basic-toggle" type="button" aria-expanded="false">Read More</button>
+      </article>
+    </section>
+
+    <p class="follow">FOLLOW FOR MORE UI INSPIRATION</p>
+
+    <section class="demo premium-demo" aria-labelledby="premium-title">
+      <h2 id="premium-title">PREMIUM READ MORE / READ LESS</h2>
+      <article class="premium-card" id="premium-card">
+        <span class="corner-art" aria-hidden="true"></span>
+        <h3>Web Design Trends</h3>
+        <div class="premium-copy-wrap">
+          <div class="premium-copy" id="premium-copy">
+            <p>Web design is constantly evolving, and new trends bring fresh opportunities for better user experiences.</p>
+            <p class="premium-extra">From minimal layouts to interactive elements, designers are focusing more on accessibility, performance, and meaningful interactions.</p>
+          </div>
+        </div>
+        <button class="premium-toggle" type="button" aria-expanded="false" aria-controls="premium-copy">
+          <span class="premium-label">Read More</span>
+          <span class="read-icon" aria-hidden="true">expand_more</span>
+        </button>
+      </article>
+    </section>
+
+    <section class="code-panels" aria-label="Code preview">
+      <div class="code-panel">
+        <div class="window-bar"><i></i><i></i><i></i><span>HTML / CSS</span></div>
+        <pre><code>&lt;button class="read-more-btn"&gt;
+  &lt;span class="material-symbols-rounded
+    read-icon"&gt;expand_more&lt;/span&gt;
+&lt;/button&gt;
+
+.premium-card .hidden-text.show {
+  opacity: 1;
+}</code></pre>
+      </div>
+      <div class="code-panel js-panel">
+        <div class="window-bar"><i></i><i></i><i></i><span>JavaScript</span></div>
+        <pre><code>if (!premiumCard.classList.contains("expandable")) {
+  premiumText.style.maxHeight = premiumText.scrollHeight + "px";
+} else {
+  premiumText.style.maxHeight = premiumText.scrollHeight + "px";
+}</code></pre>
+      </div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>
